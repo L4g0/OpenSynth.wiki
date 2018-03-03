@@ -1,0 +1,1 @@
+This is the most important part of a synth, since is the one that makes the principal sound.
